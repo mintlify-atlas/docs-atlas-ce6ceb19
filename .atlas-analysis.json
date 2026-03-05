@@ -1,0 +1,86 @@
+{
+  "projectType": "frontend",
+  "projectName": "GameHub",
+  "projectDescription": "A Vue 3 frontend application for videogame administration with user management, game catalog, and library subscriptions.",
+  "theme": "palm",
+  "primaryColor": "#8727fc",
+  "lightColor": "#8c51fc",
+  "darkColor": "#0c040c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "core/architecture",
+              "core/routing",
+              "core/state-management",
+              "core/authentication"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "components/overview",
+              "components/videogame-card",
+              "components/modals",
+              "components/navigation"
+            ]
+          },
+          {
+            "group": "API Integration",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/videogames",
+              "api/library",
+              "api/users"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/configuration",
+              "development/building",
+              "development/deployment"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "User authentication and authorization",
+    "Videogame catalog management (CRUD)",
+    "Library and subscription system",
+    "User management dashboard",
+    "Role-based access control",
+    "Material Design UI with Vuetify"
+  ],
+  "publicApiSurface": [
+    "Game.addGame(data)",
+    "Game.editGame({ id, data })",
+    "Game.deleteGame(id)",
+    "Game.getGames()",
+    "Auth.Login({ data })",
+    "Auth.GetInfo()",
+    "Auth.Logout()",
+    "Auth.Register({ data })",
+    "Library.addLibrary(data)",
+    "Library.getLibrary()",
+    "User.getUsers()",
+    "Subs.getSubs()",
+    "Subs.asignSub(data)",
+    "Subs.deleteSub(data)"
+  ]
+}
